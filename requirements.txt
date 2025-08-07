@@ -1,0 +1,10 @@
+langchain
+langchain-community
+google-generativeai
+streamlit
+langchain-google-genai
+python-dotenv
+chromadb
+pypdf
+PyPDF2
+transformers
