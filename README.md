@@ -9,7 +9,7 @@ The application processes a PDF by extracting its text, splitting it into manage
 
 1. **Load**: The PDF is loaded and its text is extracted using PyPDF2.
 2. **Split**: The text is split into chunks using LangChain's `RecursiveCharacterTextSplitter`.
-3. **Embed**: The text chunks are embedded into a vector space using GoogleGenerativeAIEmbeddings from the Gemini Pro API.
+3. **Embedding**: The text chunks are embedded into a vector space using GoogleGenerativeAIEmbeddings from the Gemini Pro API.
 4. **Store**: The embeddings are stored in a vector database using Chroma.
 5. **Retrieve**: When a user asks a question, the most relevant text chunks are retrieved from the vector database.
 6. **Generate**: The retrieved chunks are used to generate a detailed answer using the Gemini Pro model.
